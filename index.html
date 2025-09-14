@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Musée interactif - Renaissance</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="room">
+    <!-- Guide + bulle -->
+    <div class="guide-container">
+      <img src="images/icone.webp" alt="Guide" class="guide">
+      <div class="bubble" id="dialogue"></div>
+    </div>
+
+    <!-- Pagination -->
+    <div id="pagination" class="pagination"></div>
+
+    <!-- Contrôles -->
+    <div class="controls">
+      <button id="prev">← Précédent</button>
+      <button id="next">Suivant →</button>
+    </div>
+  </div>
+
+  <div class="timeline">
+      <div class="event">
+        <span>1450</span>
+        Gutenberg invente l’imprimerie
+      </div>
+      <div class="event">
+        <span>1462</span>
+        Pillage de Mainz → diffusion
+      </div>
+      <div class="event">
+        <span>1500</span>
+        200 imprimeries en Allemagne
+      </div>
+      <div class="event">
+        <span>1400–1500</span>
+        20M livres imprimés
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
