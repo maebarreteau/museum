@@ -12,7 +12,11 @@ body {
   align-items: center;
 }
 
-/* Guide */
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
 .guide-container {
   display: flex;
   align-items: flex-start;
@@ -60,7 +64,7 @@ body {
   border-right: 18px solid #fff;
 }
 
-/* Pagination */
+
 .pagination {
   display: flex;
   gap: 8px;
@@ -79,7 +83,7 @@ body {
   background: #333;
 }
 
-/* Contrôles */
+
 .controls {
   margin-top: 10px;
 }
@@ -103,7 +107,7 @@ body {
   position: relative;
   display: flex;
   justify-content: space-around;
-  align-items: center; /* centre les événements verticalement sur la ligne */
+  align-items: center; 
   margin: 40px auto;
   width: 80%;
   padding: 20px 0;
@@ -112,12 +116,12 @@ body {
 .timeline::before {
   content: "";
   position: absolute;
-  top: 50%;          /* place la ligne au milieu */
+  top: 50%;          
   left: 0;
   width: 100%;
   height: 2px;
   background: #333;
-  z-index: 0;        /* derrière les events */
+  z-index: 0;        
 }
 
 .event {
@@ -125,13 +129,39 @@ body {
   text-align: center;
   max-width: 120px;
   font-size: 0.9rem;
-  background: #f4f4f0; /* couleur du fond de la page pour "cacher" la ligne */
+  background: #f4f4f0;
   padding: 5px;
-  z-index: 1;        /* au-dessus de la ligne */
+  z-index: 1;        
 }
 
 .event span {
   display: block;
   font-weight: bold;
   margin-bottom: 5px;
+}
+
+.go-page {
+  background: #333;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  margin: 20px auto;   
+  border-radius: 12px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s ease-in-out, transform 0.2s ease-in-out;
+  display: block;      
+  text-align: center;  
+  width: fit-content;  
+  text-decoration: none;
+}
+
+.go-page:hover {
+  background: #555;
+  transform: scale(1.05);
+}
+
+.go-page:active {
+  background: #222;
+  transform: scale(0.98);
 }
